@@ -1,0 +1,21 @@
+{
+  "id": "780270f5-ab47-4fe9-8caf-96108de67521",
+  "version": "2.0",
+  "name": "HelloWorld",
+  "url": "",
+  "tests": [{
+    "id": "c3b066a4-2b55-4d5b-8e14-f38bc6eeeabd",
+    "name": "HelloWorld",
+    "commands": []
+  }],
+  "suites": [{
+    "id": "f181cf78-7e70-46e1-90c1-042c7efd7c94",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["c3b066a4-2b55-4d5b-8e14-f38bc6eeeabd"]
+  }],
+  "urls": [],
+  "plugins": []
+}
